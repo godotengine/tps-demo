@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://dj46di0ip66q5" path="res://player/bullet/effect/FlarePolar.png" id="11"]
 [ext_resource type="AudioStream" uid="uid://glpjepixvmdl" path="res://player/audio/shoot.wav" id="11_cqsut"]
 [ext_resource type="PackedScene" uid="uid://jphgr3qep5" path="res://player/bullet/bullet.tscn" id="14_bx31p"]
+[ext_resource type="Script" path="res://player/EchoVisual.gd" id="99_echo"]
 
 [sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_o4rt5"]
 properties/0/path = NodePath(".:transform")
@@ -685,6 +686,9 @@ visible = false
 
 [node name="ExplosionAudio" parent="BulletCache" index="5"]
 volume_db = -80.0
+
+[node name="EchoVisual" type="Node3D" parent="."]
+script = ExtResource("99_echo")
 
 [editable path="PlayerModel"]
 [editable path="BulletCache"]
