@@ -619,6 +619,7 @@ transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 1.0
 shape = SubResource("32")
 
 [node name="CameraBase" type="Node3D" parent="." unique_id=1510941896]
+physics_interpolation_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
 
 [node name="CameraRot" type="Node3D" parent="CameraBase" unique_id=1818326193]
